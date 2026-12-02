@@ -11,7 +11,7 @@ Shared role context: `docs/OFFER-FRONTEND.md`.
 
 ## Tech interview
 
-Coding / code-review practice. From the repo root: `pnpm install`, then `pnpm --filter prep-<exercise> dev` (or `cd packages/tech-interview/exercises/<id> && pnpm dev`).
+Coding / code-review practice. From the repo root: `pnpm install`, then `pnpm exercise <NN>` (e.g. `pnpm exercise 01`). Alternatives: `pnpm --filter prep-<exercise> dev` or `cd packages/tech-interview/exercises/<id> && pnpm dev`.
 
 Shared UI: `packages/tech-interview/packages/prep-shared` (`@prep/shared/styles.css`, `@prep/shared/products`). Keep exercise-local fixtures when the schema or volume is intentional.
 

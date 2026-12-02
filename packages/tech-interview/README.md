@@ -22,18 +22,14 @@ Install once from the repo root (pnpm workspace):
 pnpm install
 ```
 
-Then either:
+Then from the repo root:
 
 ```bash
-pnpm --filter prep-01-product-grid-bugs dev
+pnpm exercise 01
+# or: pnpm exercise 1
 ```
 
-or, from the repo root:
-
-```bash
-cd packages/tech-interview/exercises/01-product-grid-bugs
-pnpm dev
-```
+Alternatives: `pnpm --filter prep-01-product-grid-bugs dev`, or `cd packages/tech-interview/exercises/01-product-grid-bugs && pnpm dev`.
 
 3. Read **only** `BRIEF.md` (treat `COACH.md` as spoilers).
 4. In Cursor chat, say: **Start exercise 01 as interviewer**

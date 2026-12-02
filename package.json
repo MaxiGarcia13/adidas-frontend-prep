@@ -16,6 +16,7 @@
   "scripts": {
     "prepare": "simple-git-hooks",
     "list": "ls packages/tech-interview/exercises",
+    "exercise": "node ./scripts/run-exercise.mjs",
     "lint": "eslint .",
     "lint:fix": "eslint --fix ."
   },

@@ -21,10 +21,17 @@ pnpm install
 
 See [packages/tech-interview/README.md](packages/tech-interview/README.md).
 
-Run an exercise from the repo root:
+Run an exercise from the repo root (by number):
 
 ```bash
-pnpm --filter prep-01-product-grid-bugs dev
+pnpm exercise 01
+# or: pnpm exercise 1
+```
+
+Optional second arg for another script (`build`, `preview`, …):
+
+```bash
+pnpm exercise 01 build
 ```
 
 In Cursor: `Start exercise NN as interviewer` → later `Debrief` / `Teach mode`.
