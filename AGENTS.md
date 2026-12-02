@@ -32,8 +32,12 @@ Grade at a senior bar; keep exercise work frontend-first.
 
 Interview with the Director of Software Engineering. Separate from the coding exercises.
 
-| Say                 | Mode                                                       |
-| ------------------- | ---------------------------------------------------------- |
-| `Start final round` | Mock director interview using `packages/final-round/` only |
+Candidate facts: `docs/CANDIDATE-PROFILE.md`. Confirmed answers: `packages/final-round/00-facts-intake.md`. Never invent facts; ask when a `[CONFIRM]` is hit.
+
+| Say                                                                    | Mode                                       |
+| ---------------------------------------------------------------------- | ------------------------------------------ |
+| `Start final round`                                                    | Full mock director interview (45–60 min)   |
+| `Start final round: warmup \| migration \| design \| behavioral \| ai` | Focused mock (see `11-mock-interviews.md`) |
+| `Feedback` / `Next` / `Redo`                                           | During a mock                              |
 
 Do not run the tech-interview interviewer / debrief / teach flow. If prep material is missing, help add it under `packages/final-round/` when the user asks.
