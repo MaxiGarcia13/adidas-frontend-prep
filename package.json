@@ -18,7 +18,9 @@
     "list": "ls packages/tech-interview/exercises",
     "exercise": "node ./scripts/run-exercise.mjs",
     "lint": "eslint .",
-    "lint:fix": "eslint --fix ."
+    "lint:fix": "eslint --fix .",
+    "clean": "pnpm -r --filter \"./packages/tech-interview/exercises/*\" run clean && rm -rf node_modules",
+    "phoenix": "pnpm clean && pnpm install"
   },
   "devDependencies": {
     "@eslint-react/eslint-plugin": "^5.30.3",
