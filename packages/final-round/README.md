@@ -2,6 +2,16 @@
 
 Preparation for the last interview with the Director of Software Engineering.
 
-Role context shared with the coding interview: [docs/OFFER-FRONTEND.md](../../docs/OFFER-FRONTEND.md).
+This track is **independent** of the coding tech interview in `packages/tech-interview/`.
 
-This package is a placeholder. Notes and practice material will live here.
+Role context: [docs/OFFER-FRONTEND.md](../../docs/OFFER-FRONTEND.md).
+
+## How to practice
+
+In Cursor chat, say: **Start final round**
+
+The coach uses material in this package only — no exercise interviewer / debrief / teach flow.
+
+## Status
+
+Placeholder. Notes, talk tracks, and mock-interview prompts will live here.

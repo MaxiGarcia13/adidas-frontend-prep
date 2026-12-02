@@ -1,6 +1,6 @@
 # Role context (frontend focus)
 
-Condensed from the **Senior Software Engineer (Digital Tech & Brand Technologies)** offer — backend / frontend / fullstack profiles. Use this for interview-coach framing; practice exercises stay frontend-first.
+Condensed from the **Senior Software Engineer (Digital Tech & Brand Technologies)** offer — backend / frontend / fullstack profiles. Shared role framing for both prep tracks (tech interview + final round); coding exercises stay frontend-first.
 
 ## Purpose
 

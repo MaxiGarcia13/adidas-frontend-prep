@@ -1,14 +1,21 @@
 # Agent instructions
 
-pnpm workspace for Adidas interview prep.
+pnpm workspace for Adidas interview prep. Two **independent** processes — do not mix their coach flows.
 
-From the repo root: `pnpm install`, then `pnpm --filter prep-<exercise> dev` (or `cd packages/tech-interview/exercises/<id> && pnpm dev`).
+Shared role context: `docs/OFFER-FRONTEND.md`.
+
+| Process                 | Package                    | Coach rule                               |
+| ----------------------- | -------------------------- | ---------------------------------------- |
+| Tech interview (coding) | `packages/tech-interview/` | `.cursor/rules/tech-interview-coach.mdc` |
+| Final round (Director)  | `packages/final-round/`    | `.cursor/rules/final-round-coach.mdc`    |
+
+## Tech interview
+
+Coding / code-review practice. From the repo root: `pnpm install`, then `pnpm --filter prep-<exercise> dev` (or `cd packages/tech-interview/exercises/<id> && pnpm dev`).
 
 Shared UI: `packages/tech-interview/packages/prep-shared` (`@prep/shared/styles.css`, `@prep/shared/products`). Keep exercise-local fixtures when the schema or volume is intentional.
 
-Role context for both rounds: `docs/OFFER-FRONTEND.md`. Read it before an interview or debrief. Grade at a senior bar and keep exercise work frontend-first.
-
-## Tech interview
+Grade at a senior bar; keep exercise work frontend-first.
 
 | Say                                | Mode                                                  |
 | ---------------------------------- | ----------------------------------------------------- |
@@ -23,4 +30,10 @@ Role context for both rounds: `docs/OFFER-FRONTEND.md`. Read it before an interv
 
 ## Final round
 
-When the user says `Start final round`, work in `packages/final-round/`. Do not run the exercise flow. The package is a placeholder until prep material is added.
+Interview with the Director of Software Engineering. Separate from the coding exercises.
+
+| Say                 | Mode                                                       |
+| ------------------- | ---------------------------------------------------------- |
+| `Start final round` | Mock director interview using `packages/final-round/` only |
+
+Do not run the tech-interview interviewer / debrief / teach flow. If prep material is missing, help add it under `packages/final-round/` when the user asks.

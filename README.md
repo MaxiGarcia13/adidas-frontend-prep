@@ -1,11 +1,13 @@
 # Adidas interview prep
 
-pnpm workspace for two rounds of interview preparation.
+pnpm workspace for two **independent** interview processes.
 
 | Package                                            | What it is                                                |
 | -------------------------------------------------- | --------------------------------------------------------- |
 | [packages/tech-interview](packages/tech-interview) | React/TypeScript coding interview exercises               |
 | [packages/final-round](packages/final-round)       | Final interview with the Director of Software Engineering |
+
+These are separate prep tracks, not steps of one coach flow.
 
 ## Install
 
@@ -25,6 +27,10 @@ Run an exercise from the repo root:
 pnpm --filter prep-01-product-grid-bugs dev
 ```
 
+In Cursor: `Start exercise NN as interviewer` → later `Debrief` / `Teach mode`.
+
 ## Final round
 
 See [packages/final-round/README.md](packages/final-round/README.md).
+
+In Cursor: `Start final round` (uses only `packages/final-round/`; no coding-exercise coach).
