@@ -194,7 +194,9 @@ importers:
         specifier: ^2.14.0
         version: 2.14.0
 
-  exercises/00-warmup:
+  packages/final-round: {}
+
+  packages/tech-interview/exercises/00-warmup:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -222,7 +224,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/01-product-grid-bugs:
+  packages/tech-interview/exercises/01-product-grid-bugs:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -250,7 +252,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/02-wishlist-feature:
+  packages/tech-interview/exercises/02-wishlist-feature:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -278,7 +280,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/03-cart-context:
+  packages/tech-interview/exercises/03-cart-context:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -306,7 +308,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/04-plp-performance:
+  packages/tech-interview/exercises/04-plp-performance:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -334,7 +336,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/05-redux-cart:
+  packages/tech-interview/exercises/05-redux-cart:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -368,7 +370,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/06-mobx-cart:
+  packages/tech-interview/exercises/06-mobx-cart:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -402,7 +404,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/07-checkout-bugs:
+  packages/tech-interview/exercises/07-checkout-bugs:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -430,7 +432,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/08-filters-url:
+  packages/tech-interview/exercises/08-filters-url:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -458,7 +460,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/09-context-split:
+  packages/tech-interview/exercises/09-context-split:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -486,7 +488,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/10-redux-async:
+  packages/tech-interview/exercises/10-redux-async:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -520,7 +522,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/11-mobx-computed:
+  packages/tech-interview/exercises/11-mobx-computed:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -554,7 +556,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/12-perf-filter:
+  packages/tech-interview/exercises/12-perf-filter:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -582,7 +584,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/13-redux-from-scratch:
+  packages/tech-interview/exercises/13-redux-from-scratch:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -616,7 +618,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/14-zustand-from-scratch:
+  packages/tech-interview/exercises/14-zustand-from-scratch:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -647,7 +649,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  exercises/15-mobx-from-scratch:
+  packages/tech-interview/exercises/15-mobx-from-scratch:
     dependencies:
       '@prep/shared':
         specifier: workspace:*
@@ -681,7 +683,7 @@ importers:
         specifier: ^6.0.0
         version: 6.4.6(jiti@2.7.0)(yaml@2.9.1)
 
-  packages/prep-shared: {}
+  packages/tech-interview/packages/prep-shared: {}
 
 packages:
 

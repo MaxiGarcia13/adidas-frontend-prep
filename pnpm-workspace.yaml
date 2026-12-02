@@ -3,8 +3,9 @@ trustPolicy: no-downgrade
 shellEmulator: true
 
 packages:
-  - 'exercises/*'
-  - 'packages/*'
+  - packages/final-round
+  - 'packages/tech-interview/exercises/*'
+  - 'packages/tech-interview/packages/*'
 
 allowBuilds:
   esbuild: true

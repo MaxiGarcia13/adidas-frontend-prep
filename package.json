@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "packageManager": "pnpm@12.21.0",
-  "description": "Adidas frontend interview prep: React/TS exercises (bugs, features, Context, Redux, Zustand, MobX, performance) with a Cursor interview coach.",
+  "description": "Adidas interview prep workspace: coding exercises and the final-round interview.",
   "license": "ISC",
   "keywords": [
     "adidas",
@@ -15,7 +15,7 @@
   ],
   "scripts": {
     "prepare": "simple-git-hooks",
-    "list": "ls exercises",
+    "list": "ls packages/tech-interview/exercises",
     "lint": "eslint .",
     "lint:fix": "eslint --fix ."
   },

@@ -1,0 +1,7 @@
+{
+  "name": "@prep/final-round",
+  "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Preparation for the final interview with the Director of Software Engineering."
+}
