@@ -1,4 +1,4 @@
-# Adidas interview prep
+# Frontend interview prep
 
 pnpm workspace for two **independent** interview processes.
 
